@@ -80,4 +80,4 @@ Add feature importance to see which behaviours drive churn most
 Add customer segmentation (RFM analysis)
 👤 Author
 
-[Your Name] LinkedIn · GitHub
+Ambili LinkedIn · GitHub
